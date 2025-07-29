@@ -1,0 +1,29 @@
+[0m17:33:36.399845 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A49AA592B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A49874C910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A49B487890>]}
+
+
+============================== 17:33:36.403706 | d33f60f2-e929-4847-bd2f-3e55bb723372 ==============================
+[0m17:33:36.403706 [info ] [MainThread]: Running with dbt=1.9.0
+[0m17:33:36.404477 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\zeesh\\.dbt', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt init fabric_dwh', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m17:33:36.427929 [debug] [MainThread]: Starter project path: C:\Users\zeesh\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m17:33:36.450600 [info ] [MainThread]: 
+Your new dbt project "fabric_dwh" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:33:36.451294 [info ] [MainThread]: Setting up your profile.
+[0m17:33:46.821884 [info ] [MainThread]: No sample profile found for fabric.
+[0m17:33:46.823515 [debug] [MainThread]: Command `dbt init` succeeded at 17:33:46.823380 after 10.54 seconds
+[0m17:33:46.823810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A49CF323F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A49D254710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A49CEAF020>]}
+[0m17:33:46.824139 [debug] [MainThread]: Flushing usage events
+[0m17:33:48.007406 [debug] [MainThread]: An error was encountered while trying to flush usage events
